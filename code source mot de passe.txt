@@ -1,0 +1,7 @@
+#Bienvenue dans le programme de mots de passe. ce dernier vous génère des mots de passe aléatoire dépendamment de votre volonté.
+import string
+import random
+longueur=int(input("Entrez la longueur du mot de passe à générer"))
+caractères="AZERTYUIOP¨QSDFGHJKLM%µWXCVBN./§azertyuiopqsdfghjklmwxcvbn1234567890"
+mot_de_passe= "".join(random.choice(caractères) for _ in range(longueur))
+print("Le mot de passe génerer est" ,mot_de_passe,)

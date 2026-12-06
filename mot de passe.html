@@ -1,0 +1,3210 @@
+
+<!DOCTYPE html>
+
+
+
+<html lang="fr">
+
+
+
+	<head>
+
+
+
+
+
+	
+
+
+		<!-- Global site tag (gtag.js) - Google Analytics -->
+
+		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-17772353-14"></script>
+
+		<script>
+
+			window.dataLayer = window.dataLayer || [];
+
+			function gtag(){dataLayer.push(arguments);}
+
+			gtag('js', new Date());
+
+
+
+			gtag('config', 'UA-17772353-14');
+
+		</script>
+
+
+
+		
+
+
+
+
+	<title>Générateur De Mot De Passe En Ligne Aléatoire Et Fort</title>
+
+
+
+	<meta charset="utf-8">
+
+
+
+	<meta name="description" content="Le meilleur générateur de mot de passe pour créer de bons mots de passe forts, aléatoires, robustes et sécurisés allant jusqu'à mille caractères. Gratuit et sans publicité.">
+
+
+
+	<meta name="keywords" content="generateur mot de passe, mot de passe, generateur de mot de passe, mot de passe aléatoire, mot de passe sécurisé, mot de passe fort">
+
+
+
+	<meta name="robots" content="follow, index">
+
+
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+	<link rel="icon" type="image/png" href="favicon.png">
+
+
+
+	<link rel="manifest" href="/manifest/motdepasse.xyz.json">
+
+
+	<link rel="alternate" hreflang="da" href="https://www.adgangskode.xyz">
+
+	<link rel="alternate" hreflang="de" href="https://www.sicherespasswort.xyz">
+
+	<link rel="alternate" hreflang="es" href="https://www.contrasenas.xyz">
+
+	<link rel="alternate" hreflang="fr" href="https://www.motdepasse.xyz">
+
+	<link rel="alternate" hreflang="it" href="https://www.passwordsicura.xyz">
+
+	<link rel="alternate" hreflang="nl" href="https://www.wachtwoord.xyz">
+		
+	<link rel="alternate" hreflang="en" href="https://www.passwordcreator.xyz">
+
+
+
+
+
+	<style type="text/css">
+
+		#offre{
+
+			text-align: center;
+
+			padding: 22px 7px;
+
+			line-height: 24px;
+
+		}
+
+
+
+		#optimize{
+
+			display: none;
+
+		}
+
+
+
+		@font-face{
+
+			font-family: "Stratum";
+
+			src: url('css/fonts/Stratum.woff2');
+
+		}
+
+
+
+		@font-face {
+
+			font-family: "Inconsolata";
+
+			src: url('css/fonts/Inconsolata.woff2');
+
+		}
+
+
+
+		input[type=checkbox]{
+
+
+
+			display:none;
+
+		}
+
+
+
+		input[type=checkbox]+label,
+
+		select+label{
+
+			position: relative;
+
+			cursor: pointer;
+
+			user-select: none;
+
+			display: inline-block;
+
+		}
+
+
+
+		.gdmdp-specialcharacter-container input[type=checkbox]:checked+label{
+
+			font-weight: bold;
+
+		}
+
+
+
+		input[type=checkbox]+label{
+
+
+
+			padding: 0 0 17px 0;
+
+		}
+
+
+
+		select+label{
+
+
+
+			padding: 0 0 17px 0;
+
+		}
+
+
+
+		input[type=checkbox]+label:before{
+
+			display:inline-block;
+
+			vertical-align:middle;
+
+			content:'';
+
+			width:  17px;
+
+			height: 17px;
+
+			border: 1px solid #ccc;
+
+			cursor: default;
+
+		}
+
+
+
+		input[type=checkbox]:checked+label:before{
+
+			border-color:#eb0000;
+
+		}
+
+
+
+		input[type=checkbox]+label:before{
+
+			background: #fff;
+
+			border-radius: 3px;
+
+			margin-right: 6px;
+
+			margin-top: -4px;
+
+			text-align: center;
+
+			font-size: 15px;
+
+		}
+
+
+
+		input[type=checkbox]:checked+label:before{
+
+			background-color: #eb0000;
+
+			background-image: url('img/check.png');
+
+			background-position: 50% 50%;
+
+			background-repeat: no-repeat;
+
+			background-size: 11px 11px;
+
+			color: #fff;
+
+		}
+
+
+
+		.gdmdp-check-all-pwd-special{
+
+			cursor:pointer;
+
+			color:#09F;
+
+			display:inline;
+
+		}
+
+
+
+		.gdmdp-check-all-pwd-special:hover{
+
+			text-decoration:underline;
+
+		}
+
+
+
+		body{
+
+			font-family:Arial, sans-serif;
+
+			font-size:14px;
+
+			/*background-color:#f7f7f7;*/
+
+			margin:0;
+
+		}
+
+
+
+		.gdmdp-page{
+
+			margin:auto;
+
+			background-color:#fff;
+
+			box-sizing:border-box;
+
+		}
+
+
+
+		select{
+
+			background: #fff;
+
+			border: 1px solid #DDD;
+
+			border-radius: 3px;
+
+		}
+
+
+
+		h1{
+
+			display: flex;
+
+			justify-content: center;
+
+			align-items: center;
+
+			text-align:center;
+
+			text-transform: uppercase;
+
+			font: normal normal 24px Stratum, Arial, Helvetica, sans-serif;
+
+			margin: 0;
+
+		}
+
+
+
+		h1,
+
+		h1 a{
+
+			color:#333;
+
+			text-decoration:none;
+
+		}
+
+
+
+		#brand-symbol{
+
+			display: inline-block;
+
+			position: relative;
+
+			border-radius: 99px;
+
+			margin-right: 8px;
+
+			border: 2px solid #333;
+
+			height: 26px;
+
+			width:  26px;
+
+		}
+
+
+
+		#brand-symbol svg{
+
+			width: 12px;
+
+			fill: #333;
+
+			position: absolute;
+
+			left: 50%;
+
+			top: 46%;
+
+			transform: translate(-50%,-50%);
+
+		}
+
+
+
+		form{
+
+			margin: 0;
+
+		}
+
+
+
+		.gdmdp-config-title{
+
+			color: #eb0000;
+
+			margin-top:0;
+
+			margin-bottom:6px;
+
+			font-size: 16px;
+
+		}
+
+
+
+		.gdmdp-submit{
+
+			display:block;
+
+			margin:auto;
+
+			cursor:pointer;
+
+			padding: 11px 8px;
+
+
+
+			background-color:#eb0000;
+
+
+
+			border: 1px solid #eb0000;
+
+			border-bottom: 4px solid #d20606;
+
+			border-radius: 6px;
+
+
+
+			font: normal bold 20px Arial, Helvetica, sans-serif;
+
+			color:#FFF;
+
+			
+
+
+
+			outline:none;
+
+			-webkit-appearance:none;
+
+		}
+
+
+
+		.gdmdp-submit:hover{
+
+			border-bottom-color: #eb0000;
+
+		}
+
+
+
+		.gdmdp-pwd-container,
+
+		.gdmdp-pwd-container:last-child{
+
+
+
+			border-color: #ddd;
+
+			border-width: 1px;
+
+			border-style: solid;
+
+		}
+
+
+
+		.gdmdp-pwd-container{
+
+			display: flex;
+
+			border-bottom: none;
+
+			padding: 0 7px;
+
+		}
+
+
+
+		.gdmdp-pwd-container:first-child{
+
+
+
+			border-top-left-radius:  6px;
+
+			border-top-right-radius: 6px;
+
+		}
+
+
+
+		.gdmdp-pwd-container:last-child{
+
+
+
+			border-bottom-left-radius:  6px;
+
+			border-bottom-right-radius: 6px;
+
+		}
+
+
+
+		.gdmdp-pwd-container{
+
+		}
+
+
+
+		.pwd-icon{
+
+			align-self: center;
+
+			-webkit-tap-highlight-color: transparent;
+
+			cursor: pointer;
+
+			padding: 10px 0;
+
+			user-select: none;
+
+		}
+
+
+
+		.pwd-share{
+
+			width: 20px;
+
+			margin-left: 20px;
+
+		}
+
+
+
+		.js-copy-to-clipboard{
+
+			margin-left: 21px;
+
+			width: 21px;
+
+		}
+
+
+
+		.js-randomize{
+
+			margin-left: 9px;
+
+			width: 20px;
+
+		}
+
+
+
+		.rotate{
+
+			transition:all .25s ease-out;
+
+			transform:rotate(0.5turn);
+
+		}
+
+
+
+		.gdmdp-pwd-container:last-child{
+
+			margin-bottom:25px;
+
+		}
+
+
+
+		.gdmdp-pwd,
+
+		#gdmdp-pwd-concat{
+
+			outline:none;
+
+
+
+			color:#0066cc;
+
+			border: 0;
+
+			width:100%;
+
+			border-radius:0;
+
+
+
+			box-sizing:border-box;
+
+		}
+
+
+
+		.gdmdp-pwd{
+
+			font-family: Inconsolata, Monaco, Arial, Helvetica, sans-serif;
+
+			/*font-family: Arial, Helvetica, sans-serif;*/
+
+			text-align:center;
+
+		}
+
+
+
+		#gdmdp-pwd-concat{
+
+			overflow: hidden;
+
+			font: normal normal 18px Inconsolata;
+
+			text-align: center;
+
+			margin-top: 6px;
+
+			padding: 2px;
+
+		}
+
+		.gdmdp-submit-container{
+
+			text-align:center;
+
+			margin-top: 10px;
+
+			margin-bottom: 22px;
+
+		}
+
+
+
+		.gdmdp-specialcharacter-container{
+
+			width: 49px;
+
+			margin: 4px 0;
+
+		}
+
+
+
+		#footer{
+
+			text-align:center;
+
+			padding: 122px 0 10px 0;
+
+			font-size:14px;
+
+		}
+
+
+
+		#footer div{
+
+			margin-bottom: 10px;
+
+		}
+
+
+
+		.gdmdp-select{
+
+			font-size:14px;
+
+			padding: 5px 1px;
+
+			width: 60px;
+
+			color: #000;/* blue by default in iOS*/
+
+		}
+
+
+
+		#gdmdp-specialcharacterslist-container{
+
+			padding-left: 9px;
+
+			display:none;
+
+		}
+
+
+
+		#gdmdp-specialcharacters{
+
+			display: flex;
+
+			flex-wrap: wrap;
+
+		}
+
+
+
+		.gdmdp-toggle-specialcharacters-container{
+
+			margin: 0 0 16px 0;
+
+		}
+
+
+
+		.gdmdp-option-detail{
+
+			font-family: 'Courier New', Courier, monospace;
+
+			font-size: 14px;
+
+		}
+
+
+
+		.gdmdp-option-detail span{
+
+
+
+			margin-right: 2px;
+
+		}
+
+
+
+		.gdmdp-option-detail span:last-child{
+
+			margin-right: 0;
+
+		}
+
+
+
+		@media only screen and (min-width: 320px), only screen and (max-width: 320px){
+
+
+
+			.gdmdp-page{
+
+				width: 254px;
+
+			}
+
+
+
+			.gdmdp-submit{
+
+				width:100%;
+
+			}
+
+
+
+			.gdmdp-option-detail{
+
+				display:none;
+
+			}
+
+
+
+			.gdmdp-pwd{
+
+				padding: 8px 0 5px 0;
+
+				font-size: 18px;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 360px){
+
+
+
+			.gdmdp-page{
+
+				width: 254px;
+
+			}
+
+
+
+			h1{
+
+				margin: 6px auto;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 375px){
+
+
+
+			.gdmdp-page{
+
+				width: 254px;
+
+			}
+
+
+
+			h1{
+
+				margin: 6px auto;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 414px){
+
+
+
+			.gdmdp-page{
+
+				width: 254px;
+
+			}
+
+
+
+			h1{
+
+				margin: 6px auto;
+
+				font-size: 25px;
+
+			}
+
+
+
+			#brand-symbol{
+
+				height: 28px;
+
+				width:  28px;
+
+				border-width: 2px;
+
+			}
+
+
+
+			#brand-symbol svg{
+
+				width: 14px;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 480px){
+
+
+
+			.gdmdp-page{
+
+				width:440px;
+
+			}
+
+
+
+			h1{
+
+				font-size:30px;
+
+			}
+
+
+
+			.gdmdp-submit{
+
+				width:290px;
+
+			}
+
+			.gdmdp-option-detail{
+
+				display:inline;
+
+			}
+
+
+
+			.gdmdp-pwd{
+
+				padding: 6px 0;
+
+				font-size: 21px;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 600px){
+
+
+
+			.gdmdp-page{
+
+				width: 330px;
+
+			}
+
+
+
+			h1{
+
+				font-size: 30px;
+
+			}
+
+
+
+			input[type=checkbox]+label{
+
+
+
+				padding: 0 0 14px 0;
+
+			}
+
+
+
+			select+label{
+
+
+
+				padding: 0 0 15px 0;
+
+			}
+
+
+
+			#brand-symbol{
+
+				height: 32px;
+
+				width:  32px;
+
+				border-width: 2px;
+
+			}
+
+
+
+			#brand-symbol svg{
+
+				width: 15px;
+
+			}
+
+
+
+			.gdmdp-config-title{
+
+				font-size: 18px;
+
+			}
+
+		}
+
+
+
+
+
+		@media only screen and (min-width: 768px){
+
+
+
+			.gdmdp-page{
+
+				width: 363px;
+
+			}
+
+
+
+			.gdmdp-specialcharacter-container{
+
+				width: 50px;
+
+				margin: 4px 0;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 1024px){
+
+
+
+			.gdmdp-page{
+
+				width: 322px;
+
+			}
+
+
+
+			.gdmdp-submit{
+
+				width: 100%;
+
+			}
+
+
+
+			h1{
+
+				margin: 10px 0;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 1280px){
+
+
+
+			.gdmdp-page{
+
+				width: 334px;
+
+				margin-top: 113px;
+
+			}
+
+
+
+			h1{
+
+				margin: 7px 0;
+
+				font-size: 29px;
+
+			}
+
+
+
+			
+		}
+
+
+
+		@media only screen and (min-width: 1366px){
+
+
+
+			.gdmdp-page{
+
+				width: 325px;
+
+				margin-top: 38px;
+
+			}
+
+
+
+			h1{
+
+				margin: 11px 0;
+
+			}
+
+
+
+			
+		}
+
+
+
+		@media only screen and (min-width: 1440px){
+
+
+
+			.gdmdp-page{
+
+				width: 339px;
+
+				margin-top: 0;
+
+			}
+
+
+
+			
+		}
+
+
+
+		@media only screen and (min-width: 1536px){
+
+
+
+			.gdmdp-page{
+
+				width: 360px;
+
+			}
+
+
+
+			h1{
+
+				margin: 8px 0;
+
+			}
+
+
+
+			
+		}
+
+
+
+		@media only screen and (min-width: 1600px){
+
+
+
+			.gdmdp-page{
+
+				width: 376px;
+
+			}
+
+
+
+			h1{
+
+				margin: 15px 0;
+
+			}
+
+
+
+			
+		}
+
+
+
+		@media only screen and (min-width: 1680px){
+
+
+
+			.gdmdp-page{
+
+				width: 391px;
+
+			}
+
+		}
+
+
+
+		@media only screen and (min-width: 1920px){
+
+
+
+			.gdmdp-page{
+
+				width: 357px;
+
+				margin-top: 32px;
+
+			}
+
+
+
+			h1{
+
+				margin: 17px 0 9px 0;
+
+			}
+
+
+
+
+
+			
+		}
+
+
+
+		@media only screen and (min-width: 2560px){
+
+
+
+			.gdmdp-page{
+
+				width: 398px;
+
+			}
+
+
+
+
+
+			
+		}
+
+
+
+		.go-to-api{
+
+			max-width: 308px;
+
+			padding: 9px;
+
+			display: block;
+
+			text-decoration: none;
+
+			text-align: center;
+
+			margin: auto;
+
+			margin-top: 70px;
+
+			border: 1px solid #ddd;
+
+			border-radius: 4px;
+
+			font-weight: bold;
+
+			font-size: 16px;
+
+			line-height: 22px;
+
+		}
+
+		.go-to-api, .go-to-api:visited{
+
+			color: #0066cc;
+
+		}
+
+		.go-to-api:hover{
+
+			border-color: #0066cc;
+
+			color: #0066cc;
+
+		}
+
+
+
+		.go-to-api.go-out{
+
+			color: #eb0000;
+
+		}
+
+	</style>
+
+
+
+</head>
+
+
+
+
+
+<body>
+
+
+
+
+
+
+
+<div class="gdmdp-page">
+
+
+
+	
+	<h1>
+
+
+
+		
+
+
+		<a href="https://www.motdepasse.xyz"><span id="nameFirstParth">MotDePasse</span>.xyz</a>
+
+	</h1>
+
+
+
+	<form action="form-share.php" method="post" enctype="multipart/form-data" id="share-password-form">
+
+		<input type="hidden" id="share-password-value" name="password" value="">
+
+	</form>
+
+
+
+	<form action="inc/password.php" method="post" enctype="multipart/form-data" >
+
+
+
+		<div class="gdmdp-config-container">
+
+
+
+			<p class="gdmdp-config-title" id="default-config-title"><strong>Créer votre mot de passe</strong></p>
+
+
+
+
+
+			<div class="gdmdp-pwd-option">
+
+
+
+				
+				<input  checked="checked"  type="checkbox" name="gdmdp_pwd_options[]" value="preselect_pwd_number" id="gdmdp_preselect_pwd_number" >
+
+
+
+				
+				<label for="gdmdp_preselect_pwd_number">Avec des chiffres</label> <span class="gdmdp-option-detail"><span>[</span><span>1</span><span>2</span><span>3</span><span>...</span><span>]</span></span>
+
+
+
+			</div>
+
+
+
+
+
+			<div class="gdmdp-pwd-option">
+
+
+
+				
+				<input  type="checkbox" name="gdmdp_pwd_options[]" value="preselect_pwd_lowercase" id="gdmdp_preselect_pwd_lowercase" >
+
+
+
+				<label for="gdmdp_preselect_pwd_lowercase">Avec des lettres minuscules</label> 
+
+
+
+				
+				<span class="gdmdp-option-detail"><span>[</span><span>a</span><span>b</span><span>c</span><span>...</span><span>]</span></span>
+
+
+
+			</div>
+
+
+
+
+
+			<div class="gdmdp-pwd-option">
+
+
+
+				
+				<input  type="checkbox" name="gdmdp_pwd_options[]" value="preselect_pwd_uppercase" id="gdmdp_preselect_pwd_uppercase" >
+
+
+
+				<label for="gdmdp_preselect_pwd_uppercase">Avec des lettres majuscules</label> 
+
+
+
+				
+				<span class="gdmdp-option-detail"><span>[</span><span>A</span><span>B</span><span>C</span><span>...</span><span>]</span></span>
+
+
+
+			</div>
+
+			
+
+				
+
+			<div class="gdmdp-pwd-option">
+
+
+
+				
+				<input  type="checkbox" name="gdmdp_pwd_options[]" value="preselect_pwd_special" id="gdmdp-preselect-pwd-special" >
+
+
+
+				<label for="gdmdp-preselect-pwd-special">Avec des caractères spéciaux</label>
+
+
+			</div>
+
+
+
+
+
+
+
+			
+
+
+			<div id="gdmdp-specialcharacterslist-container" style=" ; ">
+
+
+
+				<div id="gdmdp-specialcharacters">
+
+				
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="~" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_1"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_1">~</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="!" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_2"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_2">!</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="@" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_3"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_3">@</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="#" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_4"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_4">#</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="$" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_5"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_5">$</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="%" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_6"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_6">%</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="^" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_7"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_7">^</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="*" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_8"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_8">*</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="(" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_9"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_9">(</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value=")" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_10"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_10">)</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="-" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_11"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_11">-</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="_" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_12"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_12">_</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="=" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_13"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_13">=</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="+" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_14"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_14">+</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="[" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_15"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_15">[</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="]" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_16"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_16">]</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="{" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_17"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_17">{</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="}" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_18"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_18">}</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value=";" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_19"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_19">;</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value=":" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_20"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_20">:</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="," name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_21"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_21">,</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="." name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_22"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_22">.</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="/" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_23"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_23">/</label>
+
+
+
+					</div>
+
+					
+
+
+					<div class="gdmdp-specialcharacter-container">
+
+
+
+						<input type="checkbox" value="?" name="gdmdp_pwd_special_selected[]" id="gdmdp_pwd_special_24"  class="gdmdp-checkbox-pwd-special" >
+
+
+
+						<label for="gdmdp_pwd_special_24">?</label>
+
+
+
+					</div>
+
+					
+				</div>
+
+
+
+
+
+				<div class="gdmdp-toggle-specialcharacters-container">
+
+
+
+					<div id="gdmdp-uncheck-all-pwd-special" class="gdmdp-check-all-pwd-special">Décocher tous les caractères spéciaux</div>
+
+
+
+					<div id="gdmdp-check-all-pwd-special" style="display:none" class="gdmdp-check-all-pwd-special">
+
+						Cocher tous les caractères spéciaux
+					</div>
+
+
+
+				</div>
+
+					
+
+			</div>
+
+
+
+
+
+			<div class="gdmdp-pwd-option">
+
+
+
+				
+
+
+				<input  type="checkbox" name="gdmdp_pwd_options[]" value="preselect_pwd_similar" id="gdmdp_preselect_pwd_similar">
+
+
+
+				
+				<label for="gdmdp_preselect_pwd_similar">Exclure les caractères similaires
+					<span class="gdmdp-option-detail"><span>[</span><span>o</span><span>O</span><span>0</span><span>1</span><span>l</span><span>I</span><span>]</span></span>
+
+				</label>
+
+				
+
+			</div>
+
+
+
+			
+
+			<div class="gdmdp-pwd-option">
+
+				<select name="gdmdp_pwd_length" id="gdmdp_pwd_length" class="gdmdp-select">
+
+
+
+								<option value="8" >8</option>
+				<option value="9" >9</option>
+				<option value="10" >10</option>
+				<option value="11" >11</option>
+				<option value="12" >12</option>
+				<option value="13" >13</option>
+				<option value="14"  selected ="selected" >14</option>
+				<option value="15" >15</option>
+				<option value="16" >16</option>
+				<option value="17" >17</option>
+				<option value="18" >18</option>
+				<option value="19" >19</option>
+				<option value="20" >20</option>
+				<option value="21" >21</option>
+				<option value="22" >22</option>
+				<option value="23" >23</option>
+				<option value="24" >24</option>
+				<option value="25" >25</option>
+				<option value="26" >26</option>
+				<option value="27" >27</option>
+				<option value="28" >28</option>
+				<option value="29" >29</option>
+				<option value="30" >30</option>
+				<option value="31" >31</option>
+				<option value="32" >32</option>
+				<option value="33" >33</option>
+				<option value="34" >34</option>
+				<option value="35" >35</option>
+				<option value="36" >36</option>
+				<option value="37" >37</option>
+				<option value="38" >38</option>
+				<option value="39" >39</option>
+				<option value="40" >40</option>
+				<option value="41" >41</option>
+				<option value="42" >42</option>
+				<option value="43" >43</option>
+				<option value="44" >44</option>
+				<option value="45" >45</option>
+				<option value="46" >46</option>
+				<option value="47" >47</option>
+				<option value="48" >48</option>
+				<option value="49" >49</option>
+				<option value="50" >50</option>
+				<option value="51" >51</option>
+				<option value="52" >52</option>
+				<option value="53" >53</option>
+				<option value="54" >54</option>
+				<option value="55" >55</option>
+				<option value="56" >56</option>
+				<option value="57" >57</option>
+				<option value="58" >58</option>
+				<option value="59" >59</option>
+				<option value="60" >60</option>
+				<option value="61" >61</option>
+				<option value="62" >62</option>
+				<option value="63" >63</option>
+				<option value="64" >64</option>
+				<option value="65" >65</option>
+				<option value="66" >66</option>
+				<option value="67" >67</option>
+				<option value="68" >68</option>
+				<option value="69" >69</option>
+				<option value="70" >70</option>
+				<option value="71" >71</option>
+				<option value="72" >72</option>
+				<option value="73" >73</option>
+				<option value="74" >74</option>
+				<option value="75" >75</option>
+				<option value="76" >76</option>
+				<option value="77" >77</option>
+				<option value="78" >78</option>
+				<option value="79" >79</option>
+				<option value="80" >80</option>
+				<option value="81" >81</option>
+				<option value="82" >82</option>
+				<option value="83" >83</option>
+				<option value="84" >84</option>
+				<option value="85" >85</option>
+				<option value="86" >86</option>
+				<option value="87" >87</option>
+				<option value="88" >88</option>
+				<option value="89" >89</option>
+				<option value="90" >90</option>
+				<option value="91" >91</option>
+				<option value="92" >92</option>
+				<option value="93" >93</option>
+				<option value="94" >94</option>
+				<option value="95" >95</option>
+				<option value="96" >96</option>
+				<option value="97" >97</option>
+				<option value="98" >98</option>
+				<option value="99" >99</option>
+				<option value="100" >100</option>
+				<option value="101" >101</option>
+				<option value="102" >102</option>
+				<option value="103" >103</option>
+				<option value="104" >104</option>
+				<option value="105" >105</option>
+				<option value="106" >106</option>
+				<option value="107" >107</option>
+				<option value="108" >108</option>
+				<option value="109" >109</option>
+				<option value="110" >110</option>
+				<option value="111" >111</option>
+				<option value="112" >112</option>
+				<option value="113" >113</option>
+				<option value="114" >114</option>
+				<option value="115" >115</option>
+				<option value="116" >116</option>
+				<option value="117" >117</option>
+				<option value="118" >118</option>
+				<option value="119" >119</option>
+				<option value="120" >120</option>
+				<option value="121" >121</option>
+				<option value="122" >122</option>
+				<option value="123" >123</option>
+				<option value="124" >124</option>
+				<option value="125" >125</option>
+				<option value="126" >126</option>
+				<option value="127" >127</option>
+				<option value="128" >128</option>
+				<option value="129" >129</option>
+				<option value="130" >130</option>
+				<option value="131" >131</option>
+				<option value="132" >132</option>
+				<option value="133" >133</option>
+				<option value="134" >134</option>
+				<option value="135" >135</option>
+				<option value="136" >136</option>
+				<option value="137" >137</option>
+				<option value="138" >138</option>
+				<option value="139" >139</option>
+				<option value="140" >140</option>
+				<option value="141" >141</option>
+				<option value="142" >142</option>
+				<option value="143" >143</option>
+				<option value="144" >144</option>
+				<option value="145" >145</option>
+				<option value="146" >146</option>
+				<option value="147" >147</option>
+				<option value="148" >148</option>
+				<option value="149" >149</option>
+				<option value="150" >150</option>
+				<option value="151" >151</option>
+				<option value="152" >152</option>
+				<option value="153" >153</option>
+				<option value="154" >154</option>
+				<option value="155" >155</option>
+				<option value="156" >156</option>
+				<option value="157" >157</option>
+				<option value="158" >158</option>
+				<option value="159" >159</option>
+				<option value="160" >160</option>
+				<option value="161" >161</option>
+				<option value="162" >162</option>
+				<option value="163" >163</option>
+				<option value="164" >164</option>
+				<option value="165" >165</option>
+				<option value="166" >166</option>
+				<option value="167" >167</option>
+				<option value="168" >168</option>
+				<option value="169" >169</option>
+				<option value="170" >170</option>
+				<option value="171" >171</option>
+				<option value="172" >172</option>
+				<option value="173" >173</option>
+				<option value="174" >174</option>
+				<option value="175" >175</option>
+				<option value="176" >176</option>
+				<option value="177" >177</option>
+				<option value="178" >178</option>
+				<option value="179" >179</option>
+				<option value="180" >180</option>
+				<option value="181" >181</option>
+				<option value="182" >182</option>
+				<option value="183" >183</option>
+				<option value="184" >184</option>
+				<option value="185" >185</option>
+				<option value="186" >186</option>
+				<option value="187" >187</option>
+				<option value="188" >188</option>
+				<option value="189" >189</option>
+				<option value="190" >190</option>
+				<option value="191" >191</option>
+				<option value="192" >192</option>
+				<option value="193" >193</option>
+				<option value="194" >194</option>
+				<option value="195" >195</option>
+				<option value="196" >196</option>
+				<option value="197" >197</option>
+				<option value="198" >198</option>
+				<option value="199" >199</option>
+				<option value="200" >200</option>
+				<option value="201" >201</option>
+				<option value="202" >202</option>
+				<option value="203" >203</option>
+				<option value="204" >204</option>
+				<option value="205" >205</option>
+				<option value="206" >206</option>
+				<option value="207" >207</option>
+				<option value="208" >208</option>
+				<option value="209" >209</option>
+				<option value="210" >210</option>
+				<option value="211" >211</option>
+				<option value="212" >212</option>
+				<option value="213" >213</option>
+				<option value="214" >214</option>
+				<option value="215" >215</option>
+				<option value="216" >216</option>
+				<option value="217" >217</option>
+				<option value="218" >218</option>
+				<option value="219" >219</option>
+				<option value="220" >220</option>
+				<option value="221" >221</option>
+				<option value="222" >222</option>
+				<option value="223" >223</option>
+				<option value="224" >224</option>
+				<option value="225" >225</option>
+				<option value="226" >226</option>
+				<option value="227" >227</option>
+				<option value="228" >228</option>
+				<option value="229" >229</option>
+				<option value="230" >230</option>
+				<option value="231" >231</option>
+				<option value="232" >232</option>
+				<option value="233" >233</option>
+				<option value="234" >234</option>
+				<option value="235" >235</option>
+				<option value="236" >236</option>
+				<option value="237" >237</option>
+				<option value="238" >238</option>
+				<option value="239" >239</option>
+				<option value="240" >240</option>
+				<option value="241" >241</option>
+				<option value="242" >242</option>
+				<option value="243" >243</option>
+				<option value="244" >244</option>
+				<option value="245" >245</option>
+				<option value="246" >246</option>
+				<option value="247" >247</option>
+				<option value="248" >248</option>
+				<option value="249" >249</option>
+				<option value="250" >250</option>
+				<option value="251" >251</option>
+				<option value="252" >252</option>
+				<option value="253" >253</option>
+				<option value="254" >254</option>
+				<option value="255" >255</option>
+				<option value="256" >256</option>
+				<option value="257" >257</option>
+				<option value="258" >258</option>
+				<option value="259" >259</option>
+				<option value="260" >260</option>
+				<option value="261" >261</option>
+				<option value="262" >262</option>
+				<option value="263" >263</option>
+				<option value="264" >264</option>
+				<option value="265" >265</option>
+				<option value="266" >266</option>
+				<option value="267" >267</option>
+				<option value="268" >268</option>
+				<option value="269" >269</option>
+				<option value="270" >270</option>
+				<option value="271" >271</option>
+				<option value="272" >272</option>
+				<option value="273" >273</option>
+				<option value="274" >274</option>
+				<option value="275" >275</option>
+				<option value="276" >276</option>
+				<option value="277" >277</option>
+				<option value="278" >278</option>
+				<option value="279" >279</option>
+				<option value="280" >280</option>
+				<option value="281" >281</option>
+				<option value="282" >282</option>
+				<option value="283" >283</option>
+				<option value="284" >284</option>
+				<option value="285" >285</option>
+				<option value="286" >286</option>
+				<option value="287" >287</option>
+				<option value="288" >288</option>
+				<option value="289" >289</option>
+				<option value="290" >290</option>
+				<option value="291" >291</option>
+				<option value="292" >292</option>
+				<option value="293" >293</option>
+				<option value="294" >294</option>
+				<option value="295" >295</option>
+				<option value="296" >296</option>
+				<option value="297" >297</option>
+				<option value="298" >298</option>
+				<option value="299" >299</option>
+				<option value="300" >300</option>
+				<option value="301" >301</option>
+				<option value="302" >302</option>
+				<option value="303" >303</option>
+				<option value="304" >304</option>
+				<option value="305" >305</option>
+				<option value="306" >306</option>
+				<option value="307" >307</option>
+				<option value="308" >308</option>
+				<option value="309" >309</option>
+				<option value="310" >310</option>
+				<option value="311" >311</option>
+				<option value="312" >312</option>
+				<option value="313" >313</option>
+				<option value="314" >314</option>
+				<option value="315" >315</option>
+				<option value="316" >316</option>
+				<option value="317" >317</option>
+				<option value="318" >318</option>
+				<option value="319" >319</option>
+				<option value="320" >320</option>
+				<option value="321" >321</option>
+				<option value="322" >322</option>
+				<option value="323" >323</option>
+				<option value="324" >324</option>
+				<option value="325" >325</option>
+				<option value="326" >326</option>
+				<option value="327" >327</option>
+				<option value="328" >328</option>
+				<option value="329" >329</option>
+				<option value="330" >330</option>
+				<option value="331" >331</option>
+				<option value="332" >332</option>
+				<option value="333" >333</option>
+				<option value="334" >334</option>
+				<option value="335" >335</option>
+				<option value="336" >336</option>
+				<option value="337" >337</option>
+				<option value="338" >338</option>
+				<option value="339" >339</option>
+				<option value="340" >340</option>
+				<option value="341" >341</option>
+				<option value="342" >342</option>
+				<option value="343" >343</option>
+				<option value="344" >344</option>
+				<option value="345" >345</option>
+				<option value="346" >346</option>
+				<option value="347" >347</option>
+				<option value="348" >348</option>
+				<option value="349" >349</option>
+				<option value="350" >350</option>
+				<option value="351" >351</option>
+				<option value="352" >352</option>
+				<option value="353" >353</option>
+				<option value="354" >354</option>
+				<option value="355" >355</option>
+				<option value="356" >356</option>
+				<option value="357" >357</option>
+				<option value="358" >358</option>
+				<option value="359" >359</option>
+				<option value="360" >360</option>
+				<option value="361" >361</option>
+				<option value="362" >362</option>
+				<option value="363" >363</option>
+				<option value="364" >364</option>
+				<option value="365" >365</option>
+				<option value="366" >366</option>
+				<option value="367" >367</option>
+				<option value="368" >368</option>
+				<option value="369" >369</option>
+				<option value="370" >370</option>
+				<option value="371" >371</option>
+				<option value="372" >372</option>
+				<option value="373" >373</option>
+				<option value="374" >374</option>
+				<option value="375" >375</option>
+				<option value="376" >376</option>
+				<option value="377" >377</option>
+				<option value="378" >378</option>
+				<option value="379" >379</option>
+				<option value="380" >380</option>
+				<option value="381" >381</option>
+				<option value="382" >382</option>
+				<option value="383" >383</option>
+				<option value="384" >384</option>
+				<option value="385" >385</option>
+				<option value="386" >386</option>
+				<option value="387" >387</option>
+				<option value="388" >388</option>
+				<option value="389" >389</option>
+				<option value="390" >390</option>
+				<option value="391" >391</option>
+				<option value="392" >392</option>
+				<option value="393" >393</option>
+				<option value="394" >394</option>
+				<option value="395" >395</option>
+				<option value="396" >396</option>
+				<option value="397" >397</option>
+				<option value="398" >398</option>
+				<option value="399" >399</option>
+				<option value="400" >400</option>
+				<option value="401" >401</option>
+				<option value="402" >402</option>
+				<option value="403" >403</option>
+				<option value="404" >404</option>
+				<option value="405" >405</option>
+				<option value="406" >406</option>
+				<option value="407" >407</option>
+				<option value="408" >408</option>
+				<option value="409" >409</option>
+				<option value="410" >410</option>
+				<option value="411" >411</option>
+				<option value="412" >412</option>
+				<option value="413" >413</option>
+				<option value="414" >414</option>
+				<option value="415" >415</option>
+				<option value="416" >416</option>
+				<option value="417" >417</option>
+				<option value="418" >418</option>
+				<option value="419" >419</option>
+				<option value="420" >420</option>
+				<option value="421" >421</option>
+				<option value="422" >422</option>
+				<option value="423" >423</option>
+				<option value="424" >424</option>
+				<option value="425" >425</option>
+				<option value="426" >426</option>
+				<option value="427" >427</option>
+				<option value="428" >428</option>
+				<option value="429" >429</option>
+				<option value="430" >430</option>
+				<option value="431" >431</option>
+				<option value="432" >432</option>
+				<option value="433" >433</option>
+				<option value="434" >434</option>
+				<option value="435" >435</option>
+				<option value="436" >436</option>
+				<option value="437" >437</option>
+				<option value="438" >438</option>
+				<option value="439" >439</option>
+				<option value="440" >440</option>
+				<option value="441" >441</option>
+				<option value="442" >442</option>
+				<option value="443" >443</option>
+				<option value="444" >444</option>
+				<option value="445" >445</option>
+				<option value="446" >446</option>
+				<option value="447" >447</option>
+				<option value="448" >448</option>
+				<option value="449" >449</option>
+				<option value="450" >450</option>
+				<option value="451" >451</option>
+				<option value="452" >452</option>
+				<option value="453" >453</option>
+				<option value="454" >454</option>
+				<option value="455" >455</option>
+				<option value="456" >456</option>
+				<option value="457" >457</option>
+				<option value="458" >458</option>
+				<option value="459" >459</option>
+				<option value="460" >460</option>
+				<option value="461" >461</option>
+				<option value="462" >462</option>
+				<option value="463" >463</option>
+				<option value="464" >464</option>
+				<option value="465" >465</option>
+				<option value="466" >466</option>
+				<option value="467" >467</option>
+				<option value="468" >468</option>
+				<option value="469" >469</option>
+				<option value="470" >470</option>
+				<option value="471" >471</option>
+				<option value="472" >472</option>
+				<option value="473" >473</option>
+				<option value="474" >474</option>
+				<option value="475" >475</option>
+				<option value="476" >476</option>
+				<option value="477" >477</option>
+				<option value="478" >478</option>
+				<option value="479" >479</option>
+				<option value="480" >480</option>
+				<option value="481" >481</option>
+				<option value="482" >482</option>
+				<option value="483" >483</option>
+				<option value="484" >484</option>
+				<option value="485" >485</option>
+				<option value="486" >486</option>
+				<option value="487" >487</option>
+				<option value="488" >488</option>
+				<option value="489" >489</option>
+				<option value="490" >490</option>
+				<option value="491" >491</option>
+				<option value="492" >492</option>
+				<option value="493" >493</option>
+				<option value="494" >494</option>
+				<option value="495" >495</option>
+				<option value="496" >496</option>
+				<option value="497" >497</option>
+				<option value="498" >498</option>
+				<option value="499" >499</option>
+				<option value="500" >500</option>
+				<option value="501" >501</option>
+				<option value="502" >502</option>
+				<option value="503" >503</option>
+				<option value="504" >504</option>
+				<option value="505" >505</option>
+				<option value="506" >506</option>
+				<option value="507" >507</option>
+				<option value="508" >508</option>
+				<option value="509" >509</option>
+				<option value="510" >510</option>
+				<option value="511" >511</option>
+				<option value="512" >512</option>
+				<option value="1000" >1000</option>
+				<option value="1337" >1337</option>
+
+				</select>
+
+
+
+				<label for="gdmdp_pwd_length">Nombre de caractères</label>
+
+
+
+			</div>
+
+
+
+
+
+			<div class="gdmdp-pwd-option">
+
+			
+
+				<select name="pwd_quantity" id="gdmdp_pwd_quantity" class="gdmdp-select">
+
+								<option value="1"  selected ="selected" >1</option>
+				<option value="2" >2</option>
+				<option value="3" >3</option>
+				<option value="4" >4</option>
+				<option value="5" >5</option>
+				<option value="6" >6</option>
+				<option value="7" >7</option>
+				<option value="8" >8</option>
+				<option value="9" >9</option>
+				<option value="10" >10</option>
+				<option value="15" >15</option>
+				<option value="20" >20</option>
+				<option value="30" >30</option>
+
+				</select>
+
+
+
+				<label for="gdmdp_pwd_quantity">Nombre de mots de passe</label>
+
+
+
+			</div>
+
+				
+
+		</div>
+
+
+
+
+
+		<div class="gdmdp-pwd-list">
+
+		
+
+
+		</div>
+
+
+
+
+
+		<div class="gdmdp-submit-container" id="submit-bottom">
+
+			<input type="submit" class="gdmdp-submit" value="Créer votre mot de passe">
+
+		</div>
+
+
+
+		
+
+
+	</form>
+
+
+
+
+
+	
+
+
+
+
+	<div id="footer">
+
+
+
+		<div><a href="/partage">Partager un mot de passe</a></div>
+
+
+
+		<div>
+
+
+
+			<a href="https://www.motdepasse.xyz/api">API motdepasse.xyz</a>
+
+
+
+		</div>
+
+
+
+		<div>
+
+
+
+			<a href="/contact">Contact</a>
+
+
+
+		</div>
+		<br/>
+		<br/>
+		<br/>
+		<br/>
+		<br/>
+		<br/>
+		<div>
+		<p style="text-align: left;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size: 14.4px;"><br /></span></p>
+<p class="MsoNormal" style="margin-bottom: 12pt; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR"> <!--[endif]--></span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:24.0pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-font-kerning:18.0pt;mso-fareast-language:FR">Comment cr&eacute;er un mot de passe
+&agrave; la fois fort et s&eacute;curis&eacute; ?</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">De nos
+jours, la s&eacute;curit&eacute; num&eacute;rique est un &eacute;l&eacute;ment primordial. Vu que la plupart des
+gens utilisent plusieurs plateformes pour communiquer, faire des &eacute;changes
+commerciaux ou encore stocker des documents, il est n&eacute;cessaire de s&eacute;curiser ces
+informations avec un mot de passe fiable. En utilisant un gestionnaire ainsi
+qu'un g&eacute;n&eacute;rateur mot de passe fort et s&eacute;curis&eacute;, vous allez pouvoir obtenir un
+mot de passe difficile &agrave; pirater. Mais alors, pourquoi faut-il bien choisir son
+password ? Quels sont les points &agrave; prendre en compte pour un mot de passe
+efficace ?</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:18.0pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">L'importance d'avoir un mot de passe fort</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Pour rappel,
+un mot de passe est un moyen d'authentification in&eacute;vitable sur des sites web ou
+applications mobiles. Il permet non seulement de prouver l'identit&eacute; de
+l'internaute, mais &eacute;galement de valider l'acc&egrave;s &agrave; son compte. Lorsqu'il s'agit
+de mot de passe, il y a toujours les termes faibles et forts. Un mot de passe
+faible est un code facile &agrave; d&eacute;crypter tandis qu'un mot de passe fort exploite
+un syst&egrave;me de chiffrement difficile &agrave; cracker. Par cons&eacute;quent, il est
+pr&eacute;f&eacute;rable de cr&eacute;er un mot de passe fort si vous avez l'intention de s&eacute;curiser
+un compte en ligne. En investissant votre temps dans la recherche d'un password
+fort, vous allez &eacute;viter toutes formes de cyberattaques.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">D'une autre
+part, la cr&eacute;ation mot de passe s&eacute;curis&eacute; et fort vous aidera &agrave; prot&eacute;ger toutes
+vos informations confidentielles, &agrave; savoir vos donn&eacute;es personnelles,
+professionnelles, financi&egrave;res ou encore m&eacute;dicales. Une fois que vous disposez
+d'un mot de passe fort, personne ne pourra acc&eacute;der &agrave; ces divers renseignements.
+Qu'il s'agisse de compte bancaire en ligne, r&eacute;seaux sociaux, messagerie
+&eacute;lectronique ou transaction, il est essentiel de les authentifier avec un
+password &agrave; la fois solide et unique. Voici des exemples de mots de passe
+s&eacute;curis&eacute;s et forts sur lesquels vous pouvez vous inspirer :</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<ul style="text-align: left;" type="disc">
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l0 level1 lfo1;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">M0t-d3-pAssE! ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l0 level1 lfo1;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">Ifbaj2320 ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l0 level1 lfo1;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">D&amp;A&amp;Ch3&sect; ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l0 level1 lfo1;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">20T$&ugrave;esL&agrave;P020.</span></li>
+</ul>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:18.0pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">Quels sont les &eacute;l&eacute;ments &agrave; consid&eacute;rer dans un mot de
+passe s&eacute;curis&eacute; et fort ?</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: center;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Dans un mot
+de passe fort et s&eacute;curis&eacute;, vous devez prendre en compte les &eacute;l&eacute;ments suivants :</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<ul style="text-align: left;" type="disc">
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l2 level1 lfo2;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">les combinaisons de plusieurs
+     caract&egrave;res ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l2 level1 lfo2;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">la longueur du mot de passe ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l2 level1 lfo2;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">la diversification des mots de
+     passe ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l2 level1 lfo2;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">la confidentialit&eacute; du password.</span></li>
+</ul>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Lors de la
+cr&eacute;ation d'un mot de passe fort, l'utilisation de combinaisons de plusieurs
+caract&egrave;res est un &eacute;l&eacute;ment crucial. En m&eacute;langeant diff&eacute;rentes cat&eacute;gories de
+caract&egrave;res, tels que les lettres majuscules et minuscules, les chiffres ainsi
+que les caract&egrave;res sp&eacute;ciaux, vous aurez l'opportunit&eacute; de rendre le mot de passe
+plus complexe. L'ajout de chiffres et de caract&egrave;res sp&eacute;ciaux inclut une couche
+de diversit&eacute; tandis que l'inclusion des lettres offre une grande vari&eacute;t&eacute; de
+possibilit&eacute;s. &Agrave; titre d'exemple, n'h&eacute;sitez pas &agrave; mettre &laquo; b0nJour! &raquo; au lieu de
+&laquo; bonjour &raquo;. Ces combinaisons de caract&egrave;res rendent votre mot de passe moins
+pr&eacute;visible, ce qui permet d'&eacute;viter les attaques des pirates informatiques.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Dans un mot
+de passe fort et s&eacute;curis&eacute;, la longueur du mot de passe est &eacute;galement un facteur
+&agrave; ne pas n&eacute;gliger. Pour information, votre mot de passe ne doit ni &ecirc;tre trop
+long ni trop court. Cependant, plus le mot de passe est long, plus il est
+difficile &agrave; deviner ou &agrave; cracker. Le seul inconv&eacute;nient d'un long mot de passe
+est qu'il n'est pas facile &agrave; retenir. Au minimum, vous pouvez opter pour 8
+caract&egrave;res, mais il est possible de mettre jusqu'&agrave; 20 caract&egrave;res. Pour rappel,
+la longueur seule ne suffit pas &agrave; g&eacute;n&eacute;rer mot de passe fort puisqu'il y a
+d'autres crit&egrave;res comme la combinaison des caract&egrave;res et la diversification des
+mots de passe.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">En ce qui
+concerne la diversification des mots de passe, il s'agit d'une technique
+consistant &agrave; cr&eacute;er diff&eacute;rents password pour chaque compte. Il faut savoir que
+l'utilisation d'un seul mot de passe pour plusieurs plateformes augmente le
+risque de vol de vos informations personnelles. Gr&acirc;ce &agrave; cette m&eacute;thode, vous
+aurez la chance d'all&eacute;ger les probl&egrave;mes en cas d'incident de s&eacute;curit&eacute;. Si votre
+compte Facebook est compromis, les autres comptes seront prot&eacute;g&eacute;s. Afin de
+mieux stocker et g&eacute;rer vos codes, il vaut mieux mettre en &oelig;uvre un gestionnaire
+de mots de passe. Avec cet outil, vous aurez la vie plus facile.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Dans le
+cadre de la creation mot de passe fort, il est indispensable de consid&eacute;rer la
+confidentialit&eacute; du mot de passe. En effet, vous ne devez pas le partager avec
+d'autres personnes puisque c'est un &eacute;l&eacute;ment confidentiel. Sur Internet, les
+arnaques peuvent prendre diff&eacute;rentes formes. Dans le cas o&ugrave; un site demande de
+divulguer votre mot de passe, il faut tout de suite se m&eacute;fier. En principe, les
+services l&eacute;gitimes ne r&eacute;clament jamais ce genre de renseignement. De m&ecirc;me pour
+les sollicitations par t&eacute;l&eacute;phone, par SMS, par mail ou autres moyens de
+communication non s&eacute;curis&eacute;s. En conservant la confidentialit&eacute; de votre code,
+vous pouvez renforcer la protection de vos comptes.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:18.0pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">Les meilleures solutions pour trouver un mot de passe
+fort et s&eacute;curis&eacute;</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Pour cr&eacute;er un mot de passe fort et s&eacute;curis&eacute;, il subsiste plusieurs solutions possibles.
+Certaines n&eacute;cessitent juste votre imagination tandis que d'autres se reposent
+sur des outils en ligne.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:13.5pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">L'utilisation d'un g&eacute;n&eacute;rateur de mot de passe comme www.motdepasse.xyz</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Actuellement,
+vous avez acc&egrave;s &agrave; des dispositifs de g&eacute;n&eacute;ration mot de passe fort sur des
+plateformes sp&eacute;cialis&eacute;es. Souvent int&eacute;gr&eacute; dans un gestionnaire de mot de passe,
+ce g&eacute;n&eacute;rateur de password est une solution pratique pour ceux qui n'ont pas le
+temps de rechercher un code personnalis&eacute;. En g&eacute;n&eacute;ral, il est capable de cr&eacute;er
+une suite ou une combinaison al&eacute;atoire de caract&egrave;res. Difficiles &agrave; deviner, les
+mots de passe issus de ces g&eacute;n&eacute;rateurs ne se basent pas sur des donn&eacute;es
+personnelles pr&eacute;visibles. &Eacute;tant donn&eacute; que les mots de passe obtenus sont
+complexes, il est recommand&eacute; de les sauvegarder dans un emplacement s&eacute;curis&eacute;.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:13.5pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">Les gestionnaires de mots de passe</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">La
+diff&eacute;rence entre le g&eacute;n&eacute;rateur et le gestionnaire de mots de passe est sans
+doute sur leur fonctionnalit&eacute;. Le premier sert seulement &agrave; g&eacute;n&eacute;rer un mot de passe
+fort alors que le second offre une multitude d'options, &agrave; savoir la conception,
+le stockage et la gestion des mots de passe. &Agrave; l'aide de cet outil,
+vous n'aurez plus besoin de vous soucier de m&eacute;moriser les codes sur vos
+diff&eacute;rents comptes. Avec les solutions les plus avanc&eacute;es, vous pouvez m&ecirc;me
+b&eacute;n&eacute;ficier d'un remplissage automatique lorsque vous &ecirc;tes sur une page de
+connexion.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:13.5pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">La technique de substitution des mots</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Comme son
+nom l'indique, la technique de substitution des mots consiste &agrave; remplacer les
+mots par des symboles identiques. L'exemple le plus fr&eacute;quent est &laquo; password &raquo;
+que vous pouvez changer par &laquo; p@$$0rD &raquo;. Gr&acirc;ce &agrave; cette m&eacute;thode, votre mot de
+passe sera plus complexe. En utilisant votre cr&eacute;ativit&eacute;, vous pouvez ais&eacute;ment
+cr&eacute;er un mot de passe non pr&eacute;visible.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:13.5pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">L'utilisation des phrases secr&egrave;tes</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Par
+d&eacute;finition, une phrase secr&egrave;te est un m&eacute;lange de mots qui ont une
+signification. En principe, vous devez &ecirc;tre le seul &agrave; en savoir la signification. Si
+vous prenez la phrase &laquo; le soleil brille pendant le jour &raquo;, par exemple, vous
+pouvez la transformer en &laquo; LsoBpLj &raquo;, &laquo; LsObrPLJ &raquo;, &laquo; Soleil.Pendant.Jour &raquo;, &laquo;
+lesoleil-jour-brille &raquo;, etc. Afin d'augmenter le niveau de s&eacute;curit&eacute; du mot de
+passe, n'h&eacute;sitez pas &agrave; y ajouter des chiffres. En d'autres termes, vous devez
+trouver une phrase au hasard et essayer de la coder. Pour retenir votre
+phrase secr&egrave;te, il suffit de la relier &agrave; une histoire que vous ne pouvez pas
+oublier.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:13.5pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">La mise &agrave; jour r&eacute;guli&egrave;re des mots de passe</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Autre
+solution efficace pour garantir la s&eacute;curit&eacute; de votre mot de passe, modifier
+r&eacute;guli&egrave;rement votre code. Au fil du temps, le mot de passe peut &ecirc;tre compromis
+&agrave; cause d'attaques potentielles. &Agrave; l'aide d'une mise &agrave; jour tous les 2 &agrave; 3
+mois, vous pouvez limiter les risques de piratage. Si vous n'&ecirc;tes pas dou&eacute; pour
+cr&eacute;er un mot de passe, vous pouvez compter sur les applications ou logiciels de
+gestion et g&eacute;n&eacute;ration mot de passe fort comme www.motdepasse.xyz.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:18.0pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">Comment bien m&eacute;moriser son mot de passe ?</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Bien
+entendu, il est essentiel de m&eacute;moriser votre mot de passe puisque sans ce code,
+vous ne pouvez plus ouvrir vos comptes. Le meilleur moyen de se souvenir de son
+mot de passe est de l'inscrire quelque part, de pr&eacute;f&eacute;rence sur un dispositif ou
+un support s&eacute;curis&eacute; comme une clef usb &agrave; digicode. De ce fait, il faut &eacute;viter de laisser votre mot de passe
+dans le bloc note, papier, fichier word, etc. Dans un premier temps, vous
+pouvez utiliser la strat&eacute;gie mn&eacute;monique, une pratique qui a pour objectif de
+procr&eacute;er une connexion qui simplifie la m&eacute;morisation de votre mot de passe.
+Pour ce faire, il faut choisir une citation ou une phrase qui vous est
+famili&egrave;re. En utilisant les premi&egrave;res lettres des mots, vous allez pouvoir
+obtenir votre password.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Autre moyen
+de m&eacute;moriser son mot de passe, se baser sur la visualisation cr&eacute;ative. Cette
+derni&egrave;re se pr&eacute;sente comme l'imagination d'une sc&egrave;ne ou de repr&eacute;sentations
+permettant de se souvenir de code d'acc&egrave;s. Dans le cas o&ugrave; vous avez une m&eacute;moire
+courte, la solution la plus adapt&eacute;e est d'utiliser un gestionnaire de mot de
+passe. Sur le web, il existe de nombreuses plateformes qui proposent ce genre
+d'outils. Si n&eacute;cessaire, vous pouvez m&ecirc;me profiter de fonctionnalit&eacute;s
+compl&eacute;mentaires, telle la synchronisation avec tous les appareils, le stockage dans
+le cloud, la r&eacute;cup&eacute;ration, le partage des identifiants ou encore l'audit de
+s&eacute;curit&eacute;.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:18.0pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">Ce qu'il ne faut pas faire pour affaiblir la s&eacute;curit&eacute;
+de votre mot de passe</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Lorsqu'il
+s'agit de cr&eacute;er un mot de passe avec un niveau de s&eacute;curit&eacute; sup&eacute;rieur, il est &eacute;galement
+important de prendre connaissance des diff&eacute;rentes erreurs &agrave; &eacute;viter.
+Malheureusement, la plupart des internautes commettent des fautes courantes qui rendent vuln&eacute;rable leurs comptes en ligne. Parmi les erreurs &agrave; ne pas faire, il y
+a :</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<ul style="text-align: left;" type="disc">
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l1 level1 lfo3;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">la r&eacute;utilisation d'un mot de
+     passe sur plusieurs plateformes ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l1 level1 lfo3;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">l'utilisation d'informations
+     trop personnelles ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l1 level1 lfo3;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">le choix d'un password avec
+     plus d'une vingtaine de caract&egrave;res ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l1 level1 lfo3;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">le stockage du mot de passe
+     dans un document non chiffr&eacute; ;</span></li>
+<li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;&#10;     line-height:normal;mso-list:l1 level1 lfo3;tab-stops:list 36.0pt"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;     &quot;Times New Roman&quot;;mso-fareast-language:FR">le fait d'oublier d'employer
+     les caract&egrave;res complexes.</span></li>
+</ul>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Quand vous
+utilisez le m&ecirc;me mot de passe pour diff&eacute;rents comptes, les hackers peuvent
+facilement avoir l'acc&egrave;s &agrave; tous ces comptes. De ce fait, il est pr&eacute;f&eacute;rable de
+choisir des mots de passe uniques pour chaque site. De cette mani&egrave;re, vous
+renforcez consid&eacute;rablement la s&eacute;curit&eacute; de l'ensemble de vos donn&eacute;es.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Il faut
+savoir que l'utilisation d'informations trop personnelles fait aussi parti des
+erreurs qu'il faut &agrave; tout prix &eacute;viter. En effet, les pirates informatiques
+peuvent deviner votre nom, le nom de votre animal de compagnie, votre adresse
+ou votre date de naissance via vos r&eacute;seaux sociaux. La solution est donc de ne
+pas mettre des renseignements trouvables en ligne dans votre password. Comme
+vous le saviez d&eacute;j&agrave;, le mieux est de privil&eacute;gier les combinaisons al&eacute;atoires de
+lettres, chiffres, symboles et autres caract&egrave;res sp&eacute;cifiques tel que notre g&eacute;n&eacute;rateur vous offre !</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Pour
+certaines personnes, utiliser un long mot de passe avec plus de 20 caract&egrave;res
+peut sembler &ecirc;tre une solution efficace en termes de renforcement de mot de
+passe. Cependant, il s'agit d'une erreur &agrave; &eacute;viter puisque vous risquez
+d'oublier ce code d'acc&egrave;s. Dans le cas o&ugrave; vous n'avez pas de gestionnaire de
+mot de passe, il est conseill&eacute; de choisir un password plus court, mais avec de
+nombreux caract&egrave;res diff&eacute;rents. Par ailleurs, il ne faut pas oublier que
+certaines plateformes n'acceptent pas les mots de passe de moins de 15 mots ou
+plus de 20 mots.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Faciles &agrave;
+cracker, les mots de passe stock&eacute;s dans un document non s&eacute;curis&eacute; est une autre
+erreur que plusieurs personnes commettent. Pour &ecirc;tre plus clair, vous ne devez
+jamais sauvegarder votre mot de passe dans un fichier texte, sur des
+blocs-notes ou dans des applications mobiles. L'id&eacute;al est de garder votre password
+dans un outil num&eacute;rique tel qu'un gestionnaire de mot de passe ou un logiciel
+capable de d&eacute;tecter les violations de donn&eacute;es.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Il est
+ind&eacute;niable qu'employer les caract&egrave;res complexes renforce la s&eacute;curit&eacute; de votre
+mot de passe. Outre les chiffres et les lettres, vous pouvez donc mettre des
+symboles sp&eacute;ciaux comme &sect;, !, &pound;, @, %, #, etc. Pour rendre la cr&eacute;ation de mot de passe encore
+plus forte, pensez &agrave; utiliser des majuscules ainsi que des minuscules.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: center;"><strong><span style="font-size:18.0pt;&#10;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;&#10;mso-fareast-language:FR">Quelques conseils pour renforcer la s&eacute;curit&eacute; de votre
+mot de passe</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Mesure de
+s&eacute;curit&eacute; servant &agrave; optimiser la protection des comptes, l'authentification &agrave;
+deux facteurs ou 2FA est une technologie &agrave; privil&eacute;gier. Son principe est
+simple, elle exige une seconde preuve d'identit&eacute; lorsque vous allez vous
+connecter &agrave; un site web. Une fois cette option activ&eacute;e, les pirates
+informatiques auront du mal &agrave; acc&eacute;der &agrave; vos comptes. La plupart du temps, elle
+fonctionne en envoyant un code de v&eacute;rification sur votre smartphone. Par cons&eacute;quent,
+seule une personne peut ouvrir le compte en ligne puisque le code qu'elle va
+recevoir s'affichera uniquement sur son t&eacute;l&eacute;phone.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">L'une des
+menaces les plus fr&eacute;quentes en mati&egrave;re de s&eacute;curit&eacute; est le phishing, une
+cyberattaque qui se repose sur la transmission de mails malveillants. Si vous
+recevez un courrier &eacute;lectronique suspect, il vaut mieux le laisser parmi les
+messages non lus. D&egrave;s que vous cliquez sur la pi&egrave;ce jointe ou le lien, votre
+mot de passe ainsi que votre compte risquent d'&ecirc;tre pirat&eacute;s. Afin d'y rem&eacute;dier,
+il ne faut jamais fournir vos contacts &agrave; des inconnus. Quand vous allez
+naviguer sur Internet, il est recommand&eacute; d'entrer sur les sites s&eacute;curis&eacute;s et
+reconnus munis d'un certificat d'authentification s&eacute;curis&eacute;.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">Un dernier
+conseil pr&eacute;cieux, n'h&eacute;sitez pas &agrave; vous entrainer sur la cybers&eacute;curit&eacute;. Afin
+d'am&eacute;liorer la s&eacute;curit&eacute; de votre mot de passe, apprenez le fonctionnement des
+techniques de piratage, les types de menaces, la gestion des identit&eacute;s, les
+outils de protection, etc. &Agrave; l'aide des diff&eacute;rentes ressources en ligne, vous
+pourriez d&eacute;couvrir toutes sortes de vid&eacute;os, tutoriels et articles qui
+expliquent ces divers concepts. Si vous avez le temps, vous pouvez m&ecirc;me
+participer &agrave; des formations ou programmes de sensibilisation sur ce sujet.
+Apr&egrave;s avoir acquis les connaissances n&eacute;cessaires, vous aurez l'occasion de
+mieux s&eacute;curiser vos comptes et utiliser des mots de passe plus efficaces notamment gr&acirc;ce &agrave; la cr&eacute;ation de mot de passe fort en ligne.</span></p>
+<p class="MsoNormal" style="margin-bottom: 0cm; line-height: normal; text-align: left;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&#10;&quot;Times New Roman&quot;;mso-fareast-language:FR">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height: normal; text-align: justify;"><span style="font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;&#10;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-fareast-language:FR">En somme, la
+cr&eacute;ation d'un mot de passe fort et s&eacute;curis&eacute; requiert la prise en compte d'un
+certain nombre d'&eacute;l&eacute;ments comme la longueur, la combinaison, la confidentialit&eacute;
+ou la diversification des caract&egrave;res. Afin d'avoir un bon mot de passe,
+plusieurs solutions sont &agrave; votre disposition, &agrave; savoir l'utilisation d'un
+g&eacute;n&eacute;rateur mot de passe de type motdepasse.xyz, et un gestionnaire de mot de passe, ou une m&eacute;thode de substitution
+des mots ou encore une phrase secr&egrave;te. Gr&acirc;ce &agrave; ces techniques et outils, vous
+serez s&ucirc;r qu'aucun hacker n'acc&egrave;de &agrave; vos informations personnelles.</span></p>
+		
+		</div>
+
+
+	</div>
+
+
+
+
+
+</div>
+
+
+
+<script>
+
+if (window.top !== window.self) window.top.location.replace(window.self.location.href);
+
+
+
+window.addEventListener('DOMContentLoaded', function(){
+
+
+
+	let specialCharactersListContainer = document.getElementById('gdmdp-specialcharacterslist-container');
+
+
+
+	let checkLabelAllSpecialCharactersDomElement = document.getElementById('gdmdp-check-all-pwd-special');
+
+
+
+	let uncheckLabelAllSpecialCharactersDomElement = document.getElementById('gdmdp-uncheck-all-pwd-special');
+
+
+
+	let formInputCheckSpecialCharactersDomElement = document.getElementById('gdmdp-preselect-pwd-special');
+
+
+
+
+
+	function selectOnMouseUp(el){
+
+
+
+		el.addEventListener('mouseup', function(){this.select();});
+
+	}
+
+
+
+	function documentAllSpecialCharacters(){
+
+
+
+		return Array.from(document.querySelectorAll('.gdmdp-checkbox-pwd-special'));
+
+	}
+
+
+
+	function uncheckAllSpecialCharacters(){
+
+
+
+		documentAllSpecialCharacters().forEach(function (el){
+
+
+
+			el.checked = false;
+
+		});
+
+	}
+
+
+
+	function checkAllSpecialCharacters(){
+
+
+
+		documentAllSpecialCharacters().forEach(function (el){
+
+
+
+			el.checked = true;
+
+		});
+
+	}
+
+
+
+	Array.from(document.querySelectorAll('.gdmdp-pwd, #gdmdp-pwd-concat')).forEach(function (el){
+
+
+
+		selectOnMouseUp(el);
+
+	});
+
+
+
+
+
+	formInputCheckSpecialCharactersDomElement.addEventListener('click', function(){
+
+
+
+		if(this.checked){
+
+
+
+			checkAllSpecialCharacters();
+
+
+
+			if(specialCharactersListContainer.style.display !== 'block'){
+
+
+
+				specialCharactersListContainer.style.display = 'block';
+
+			}
+
+
+
+			if(specialCharactersListContainer.style.display === 'block'){
+
+
+
+				checkLabelAllSpecialCharactersDomElement.style.display = 'none';
+
+
+
+				uncheckLabelAllSpecialCharactersDomElement.style.display = 'block';
+
+			}
+
+		}
+
+
+
+		if(!this.checked){
+
+
+
+			specialCharactersListContainer.style.display = 'none';
+
+
+
+			uncheckAllSpecialCharacters();
+
+		}
+
+	});
+
+
+
+	uncheckLabelAllSpecialCharactersDomElement.addEventListener('click', function(){
+
+
+
+		formInputCheckSpecialCharactersDomElement.checked = false;
+
+
+
+		uncheckAllSpecialCharacters();
+
+
+
+		this.style.display = 'none';
+
+
+
+		checkLabelAllSpecialCharactersDomElement.style.display = 'block';
+
+	});
+
+
+
+
+
+	checkLabelAllSpecialCharactersDomElement.addEventListener('click', function(){
+
+
+
+		formInputCheckSpecialCharactersDomElement.checked = true;
+
+
+
+		checkAllSpecialCharacters();
+
+
+
+		this.style.display = 'none';
+
+
+
+		uncheckLabelAllSpecialCharactersDomElement.style.display = 'block';
+
+	});
+
+
+
+	Array.from(document.querySelectorAll('.js-copy-to-clipboard')).forEach(function (el){
+
+
+
+		el.addEventListener('click', function(){
+
+
+
+			Array.from(document.querySelectorAll('.js-copy-to-clipboard')).forEach(function (el){
+
+
+
+				el.src = 'img/copy-to-clipboard.png';
+
+			});
+
+
+
+			el.src = 'img/copy-to-clipboard-red.png';
+
+
+
+			let input = el.parentNode.getElementsByClassName('pwd-string')[0];
+
+
+
+			input.select();
+
+
+
+			navigator.clipboard.writeText(input.value);
+
+		});
+
+	});
+
+
+
+	Array.from(document.querySelectorAll('.js-randomize')).forEach(function (el){
+
+
+
+		el.addEventListener('click', function(){
+
+
+
+
+
+			Array.from(document.querySelectorAll('.js-copy-to-clipboard')).forEach(function (el){
+
+
+
+				el.src = 'img/copy-to-clipboard.png';
+
+			});
+
+
+
+			el.classList.add('rotate');
+
+
+
+			setTimeout(function(){
+
+                el.classList.remove('rotate');
+
+            }, 300);
+
+
+
+			let input = el.parentNode.getElementsByClassName('pwd-string')[0];
+
+
+
+			let password = input.value;
+
+
+
+			let passwordShuffled = password.split('').sort(()=>0.5-Math.random()).join('');
+
+
+
+			input.value = passwordShuffled;
+
+
+
+
+
+			let concatInput = document.getElementById('gdmdp-pwd-concat');
+
+
+
+			if(concatInput){
+
+
+
+				let concatInputValue = concatInput.value;
+
+
+
+				concatInput.value = concatInputValue.replace(password, passwordShuffled);
+
+			}
+
+		});
+
+	});
+
+
+
+	Array.from(document.querySelectorAll('.share-password-button')).forEach(function (el){
+
+
+
+		el.addEventListener('click', function(){
+
+
+
+			let form = document.getElementById('share-password-form');
+
+
+
+			document.getElementById('share-password-value').value = el.dataset.password;
+
+
+
+			form.submit();
+
+		})
+
+	});
+
+
+
+	documentAllSpecialCharacters().forEach(function (el){
+
+
+
+		el.addEventListener('click', function(){
+
+
+
+			if(el.checked){
+
+
+
+				formInputCheckSpecialCharactersDomElement.checked = true;
+
+			}
+
+
+
+
+
+			if(!Array.from(document.querySelectorAll('.gdmdp-checkbox-pwd-special:checked')).length){
+
+
+
+				formInputCheckSpecialCharactersDomElement.checked = false;
+
+
+
+				uncheckLabelAllSpecialCharactersDomElement.style.display = 'none';
+
+
+
+				checkLabelAllSpecialCharactersDomElement.style.display = 'block';
+
+			}
+
+		})
+
+	});
+
+});
+
+</script>
+
+
+
+</body>
+
+</html>
